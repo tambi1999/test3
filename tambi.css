@@ -1,0 +1,38 @@
+body{
+background-color: #F0E4D3;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+
+}
+form{
+
+background-color:#F0E4D3;
+padding: 10px;
+width: 80%;
+display: flex;
+flex-wrap: wrap;
+gap: 5px;
+}
+form input{
+
+border: none;
+outline: none;
+color:#D9A299;
+padding: 5px 10px;
+flex-basis: 200px;
+flex-grow: 1;
+
+}
+form button{
+
+background-color: #D9A299;
+color: white;
+border: none;
+cursor: pointer;
+padding: 5px 10px ;
+flex-basis: 30px;
+flex-grow: 1;
+
+}
